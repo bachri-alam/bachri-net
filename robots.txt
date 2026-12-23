@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bachri.net/sitemap.xml
